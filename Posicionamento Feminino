@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manual de Posicionamento Feminino</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #fff5f7;
+    color: #333;
+}
+header {
+    background: linear-gradient(135deg, #8B0000, #b22222);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+h2 {
+    font-family: 'Playfair Display', serif;
+    color: #8B0000;
+}
+section {
+    padding: 60px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+.button {
+    display: inline-block;
+    background-color: #8B0000;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+.button:hover {
+    background-color: #b22222;
+}
+.highlight {
+    background-color: #ffe6ea;
+    padding: 30px;
+    border-radius: 12px;
+}
+ul {
+    line-height: 1.8;
+}
+footer {
+    background-color: #8B0000;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+.price {
+    font-size: 32px;
+    font-weight: bold;
+    color: #8B0000;
+}
+.small {
+    font-size: 14px;
+    opacity: 0.8;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Pare de Aceitar Migalhas Emocionais</h1>
+<p>Aprenda a se posicionar com firmeza e ser tratada com respeito.</p>
+<a href="#comprar" class="button">QUERO ME POSICIONAR AGORA</a>
+</header>
+
+<section>
+<h2>Você já passou por isso?</h2>
+<ul>
+<li>Se calou para evitar conflito</li>
+<li>Aceitou menos do que merece</li>
+<li>Sentiu ansiedade esperando mensagem</li>
+<li>Deu mais do que recebeu</li>
+</ul>
+<p>O problema não é falta de amor. É falta de posicionamento.</p>
+</section>
+
+<section class="highlight">
+<h2>Manual de Posicionamento Feminino – Edição Premium</h2>
+<p>Um guia prático de 30 páginas para mulheres que decidiram recuperar sua autoestima e impor respeito.</p>
+<ul>
+<li>✔ 30 páginas estruturadas</li>
+<li>✔ Exercícios guiados</li>
+<li>✔ Plano de 30 dias</li>
+<li>✔ Ilustrações inspiradoras</li>
+<li>✔ Acesso imediato em PDF</li>
+</ul>
+</section>
+
+<section>
+<h2>O que você vai aprender:</h2>
+<ul>
+<li>Como criar limites sem culpa</li>
+<li>Como desenvolver postura firme</li>
+<li>Como parar de implorar por atenção</li>
+<li>Como recuperar sua autoestima</li>
+</ul>
+</section>
+
+<section id="comprar" style="text-align:center;">
+<h2>Invista em você hoje</h2>
+<p class="price">R$ 20,09</p>
+<p class="small">Acesso imediato após a compra</p>
+<a href="#" class="button">COMPRAR AGORA</a>
+<p class="small">Garantia de 7 dias</p>
+</section>
+
+<footer>
+<p>Você não nasceu para aceitar migalhas. Você nasceu para ser escolhida com respeito.</p>
+</footer>
+
+</body>
+</html>
